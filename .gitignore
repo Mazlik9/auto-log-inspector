@@ -1,0 +1,86 @@
+# Virtual Environment
+venv/
+.env
+.env.local
+.env.production
+
+# PyCharm
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Models and Data (не коммитим большие файлы)
+models/trained/
+data/raw/
+data/processed/
+*.pkl
+*.pth
+*.h5
+*.joblib
+*.model
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Database
+*.db
+*.sqlite3
+
+# Temporary files
+*.tmp
+*.temp
+
+# IDE
+.vscode/
+*.swp
+*.swo
+
+# Data files (примеры, можно добавить специфичные)
+*.csv
+*.json
+*.parquet
